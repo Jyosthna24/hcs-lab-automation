@@ -4,6 +4,8 @@
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
+> **Status:** used in my PhD CFTR drug-screening workflow on real data from two microscopes (ImageXpress and Opera Phenix). The repo ships a synthetic-data demo (`scripts/demo.py`) and CI, so it runs end-to-end without any lab data.
+
 **Lab automation and systems integration for high-content screening. It connects the microscope (ImageXpress with MetaXpress, or Opera Phenix) directly to the analysis pipeline and the reporting. A finished plate is picked up, copied, checked, analysed and reported with no manual steps: an Excel workbook, a GraphPad Prism file, figures, a PowerPoint deck and a written summary.**
 
 I built this during my PhD (UCL) to automate a CFTR drug-screening workflow that runs on two microscopes. Before, every plate meant:
